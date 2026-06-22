@@ -1,0 +1,7 @@
+# Mandatory: Use Python 3.12 or lower (3.13 is NOT currently supported by MediaPipe)
+# Run: pip install -r requirements.txt
+
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+numpy<2.0.0
+pyautogui
